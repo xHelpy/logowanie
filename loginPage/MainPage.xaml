@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="loginPage.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="poczta.png"
+                HeightRequest="140"
+                WidthRequest="140"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a hovercraft number nine" />
+
+            <Entry TextChanged="Empty_TextChanged" WidthRequest="270" x:Name="Empty" Placeholder="Adres E-mail">
+            </Entry>
+            <Entry TextChanged="Empty2_TextChanged" WidthRequest="270" IsPassword="True" x:Name="Empty2" Placeholder="Hasło">
+
+            </Entry>
+            <Button Clicked="Button_Clicked"  WidthRequest="270" FontSize="17" BackgroundColor="#008080" Text="Zaloguj się">
+                
+            </Button>
+            <Button WidthRequest="270" BackgroundColor="White" TextColor="black" Text="Nie pamiętasz hasła?">
+
+            </Button>
+            <Label WidthRequest="270"  HorizontalTextAlignment="Center" TextColor="Gray" HorizontalOptions="Center" Text=" ────── Lub zaloguj się przez ────── "></Label>
+
+            <HorizontalStackLayout HorizontalOptions="Center" Padding="10" Spacing="7">
+                <Button  WidthRequest="70" HeightRequest="70" BackgroundColor="White" BorderWidth="1.5" ImageSource="google.png">
+                    
+                </Button>
+                <Button WidthRequest="70" HeightRequest="70" BackgroundColor="White" BorderWidth="1.5" ImageSource="facebook.jpg">
+
+                </Button>
+                <Button WidthRequest="70" HeightRequest="70" BackgroundColor="White" BorderWidth="1.5" ImageSource="apple.png">
+
+                </Button>
+            </HorizontalStackLayout>
+            <Button WidthRequest="300" HeightRequest="70" TextColor="#008080" BackgroundColor="White"  Text="Załóż nowe konto">
+
+            </Button>
+            <Label x:Name="Output" HorizontalOptions="Center" TextColor="#228282" FontSize="25" Text="">
+                
+            </Label>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
